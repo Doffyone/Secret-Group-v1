@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Group</title>
+    <style>
+        body {
+            background-color: rgb(190, 41, 209);
+            margin: 0;
+            padding-top: 60px;
+            background-image: url('fundao.png');
+        }
+        header {
+            background-color: rgba(137, 43, 226, 0.856);
+            width: 100%;
+            color: aliceblue;
+            height: 60px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+        .logo {
+            text-align: left;
+            font-size: 40px;
+            font-family: "8bitOperatorPlus-Bold";
+            display: block;
+            margin-left: 100px;
+            line-height: 140%;
+            position: relative;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        .rede {
+            /*float: right;
+	        margin: 0;
+	        position: absolute;
+	        top: 8%;
+            margin-left: 1%;
+            max-height: 30px;
+            display: block;*/
+            position: absolute;
+            top: 0px; /* Ajuste a distância do topo */
+            left: 10px; /* Ajuste a distância da direita */
+            
+        }
+
+        .rede img {
+            position: relative;
+            max-height: 65px;
+            width: auto;
+        }
+        .topper {
+            background-color: rgba(225, 0, 255, 0.815);
+            background-position: center;
+            text-align: center;
+            width: 700px;
+            height: 970px;
+            position: relative;
+            padding-top: 30px;
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+
+        .topper img {
+            max-height: 700px;
+            width: auto;
+            margin: 0 auto;
+            max-width: 100%;
+            position: relative;
+            display: block;
+        }
+        .chapters {
+            background-color: rgb(255, 0, 119);
+            width: 90%;
+            border-radius: 30px;
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+
+        .chapters a {
+            font-size: 50px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            font-family: OCR A Std, monospace;
+        }
+
+        .chapters2 {
+            font-size: 50px;
+            background-color: rgb(255, 0, 119);
+            width: 90%;
+            display: block;
+            font-family: OCR A Std, monospace;
+            border-radius: 30px;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+
+        .chapters2 a {
+            font-size: 50px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            font-family: OCR A Std, monospace;
+        }
+        
+        
+        .chapters3 {
+            font-size: 50px;
+            background-color: rgb(255, 0, 119);
+            width: 90%;
+            display: block;
+            font-family: OCR A Std, monospace;
+            border-radius: 30px;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+
+        .chapters3 a {
+            font-size: 50px;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            font-family: OCR A Std, monospace;
+        }
+
+        footer {
+            background-color: rgba(137, 43, 226, 0.89);
+            height: 100px;
+            color: aliceblue;
+        }
+
+
+        .rights {
+           text-align: center; 
+           font-size: 30px;
+           margin-top: 500px;
+           display: block;
+        }
+        .rights2 {
+            text-align: center;
+            font-size: 25px;
+            display: block;
+        }
+        .logo2 {
+            position: absolute;
+            top: 0px; /* Ajuste a distância do topo */
+            right: 10px; /* Ajuste a distância da direita */
+        }
+
+        .logo2 img {
+            max-height: 59px;
+            width: auto;
+        }
+
+        .divi {
+            background-color: rgba(0, 195, 255, 0);
+            height: 10px;
+
+        }
+
+        .logo3 {
+            /*float: right;
+            margin-left: 89%;
+	        position: absolute;
+	        top: 10%;
+            display: block;*/
+            position: absolute;
+            top: 5px; /* Ajuste a distância do topo */
+            right: 80px; /* Ajuste a distância da direita */
+        }
+
+        .logo3 img {
+            max-height: 50px;
+            width: auto;
+        }
+
+        section {
+            background-color: blueviolet;
+            width: 370px;
+            height: 150px;
+            margin: 0 auto;
+            max-width: 100%; /* Garante que o elemento não exceda a largura da tela em dispositivos móveis */
+        }
+
+        section img {
+            margin-left: 60%;
+            line-height: 170px;
+        }
+
+        section p {
+            margin-left: 10px;
+            font-size: 23px;
+            line-height: 0px;
+            color: aliceblue;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            position: absolute;
+        }
+
+        section ul {
+            position: absolute;
+            margin-top: 50px;
+            color: aliceblue;
+        }
+
+        .img2 {
+            float: right;
+            max-height: 150px;
+        }
+
+        .audio-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <span class="logo">
+            Secret Group
+        </span>
+
+        <span class="rede">
+            <a href="https://x.com/SecretGroupReal" target="_blank">
+                <img src="henry face.png" alt="">
+            </a>
+        </span>
+        <span class="logo2">
+            <a href="https://x.com/SecretGroupReal">
+                <img src="twittersimbolo.png" alt="">
+            </a>
+        </span>
+        <span class="logo3">
+            <a href="https://youtu.be/xvFZjo5PgG0?si=4_56k9Rp1ijDK6PI">
+                <img src="discordo.png" alt="">
+            </a>
+        </span>
+    </header>
+
+    <div class="topper">
+        <img src="Henri colors.png" alt="">
+        <br>
+        <span class="chapters">
+            <a href="https://youtu.be/xvFZjo5PgG0?si=dCqTmZJMkEpA0Z0C">Chapter 1</a>
+        </span>
+        <br>
+        <span class="chapters2">
+            <a href="https://youtu.be/xvFZjo5PgG0?si=dCqTmZJMkEpA0Z0C">Chapter 2</a>
+        </span>
+        <br>
+        <span class="chapters3">
+            <a href="https://youtu.be/xvFZjo5PgG0?si=dCqTmZJMkEpA0Z0C">Chapter 3</a>
+        </span>
+    </div>
+
+    <br>
+    
+
+    <section>
+        <p>Doffyone Salut
+          <ul>
+            <li>
+                Web-Dev
+            </li>
+            <li>
+                Artist
+            </li>
+        </ul>  
+        </p>
+        <img src="killua2.gif" alt="" class="img2">
+        <!--<img src="mook.gif" alt="">-->
+    </section>
+
+    <br>
+
+    <div class="audio-container">
+        <audio src="True Angel.mp3" autoplay controls></audio>
+    </div>
+    
+    <br>
+
+    <footer>
+        <div class="divi">
+        </div>
+        <span class="rights2">
+            <p>© 2025 Todos os direitos reservados</p>
+        </span>
+    </footer>
+</body>
+</html>
